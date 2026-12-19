@@ -1,0 +1,17 @@
+# Robôs de treinamento de modelos de IA: bloqueados
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
+Disallow: /
+
+# Buscadores e IAs de busca/resposta com citação (Googlebot, Bingbot,
+# OAI-SearchBot, Claude-SearchBot, PerplexityBot etc.): liberados
+User-agent: *
+Allow: /
+
+Sitemap: https://habitacaoemfoco.com.br/sitemap.xml
